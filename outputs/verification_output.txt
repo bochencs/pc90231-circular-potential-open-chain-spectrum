@@ -1,0 +1,10 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'CircularChain.conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularChain.plucker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularChain.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularChain.two_crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularChain.five_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularChain.far_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularChain.dominant_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircularChain.opposite_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exact transport, brackets, determinants, endpoint identities and histories passed.
